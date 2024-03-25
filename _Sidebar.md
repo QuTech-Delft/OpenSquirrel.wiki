@@ -3,3 +3,5 @@
 # [Documentation](https://github.com/QuTech-Delft/OpenSquirrel/wiki/Documentation)
 
 # [Tools](https://github.com/QuTech-Delft/OpenSquirrel/wiki/Tools)
+
+# [Dev Container](https://github.com/QuTech-Delft/OpenSquirrel/wiki/Dev-Container)
