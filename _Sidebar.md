@@ -1,3 +1,2 @@
-Installation
-
-Documentation
+[Installation](https://github.com/QuTech-Delft/OpenSquirrel/wiki/Installation)
+[Documentation](https://github.com/QuTech-Delft/OpenSquirrel/wiki/Documentation)
