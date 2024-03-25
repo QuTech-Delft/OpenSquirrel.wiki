@@ -1,5 +1,7 @@
 ## PyCharm
 
+### Setting up / Running the Dev Container
+
 Open the Dev Container configuration file located at `.devcontainer/devcontainer.json` in the PyCharm editor.
 
 On the left of the editor, in the gutter, you should see the Docker icon:
@@ -14,7 +16,7 @@ If no Dev Containers have been created previously,
 select the former option and proceed to create a Dev Container,
 otherwise select the latter option to list the existing Dev Containers.
 
-#### Create Dev Container and Mount Sources...
+#### A. Create Dev Container and Mount Sources...
 
 1. If you select **Create Dev Container and Mount Sources...**,
   a separate window (*Building Dev Container*) will open and
@@ -26,9 +28,9 @@ otherwise select the latter option to list the existing Dev Containers.
 4. Proceed by choosing your PyCharm installation, from the dropdown menu that appears at the top,
   and click **Continue**.
 5. A connection is established with the remote host and a new PyCharm window is opened.
-6. Skip the following subsection and proceed below.
+6. Skip the following subsection and proceed with the section: **Continuing in the Dev Container**.
 
-#### Show Dev Containers
+#### B. Show Dev Containers
 
 1. If you select **Show Dev Containers**,
   a separate window appears where the existing (previously created) Dev Containers are listed by their name and status
@@ -52,6 +54,10 @@ otherwise select the latter option to list the existing Dev Containers.
   ```
 
   The `-i` flag stands for interactive session and the `-t` stands for running it in the terminal.
+
+3. Proceed in the following section: **Continuing in the Dev Container** 
+
+### Continuing in the Dev Container
 
 Once you have accessed the Dev Container, change to the user **pydev**:
 
