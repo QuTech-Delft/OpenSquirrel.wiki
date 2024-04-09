@@ -1,13 +1,18 @@
 ## MkDocs
 
-The documentation is generated using MkDocs. For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+The documentation is generated using [MkDocs](https://www.mkdocs.org).
 
-    mkdocs.yml    # The configuration file.
+    mkdocs.yml            # The configuration file.
     docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+        _static/          # Images used in the docs
+        javascripts/      # JS configuration files for extensions.
+        reference/        # HTML reference.
+        index.md          # The documentation homepage.
+        tutorial.md
+        how-to-guides.md      
+        reference.md      # Code references (auto-generated through `../scripts/gen_reference_page.py`).
 
-In order to build `OpenSquirrel` documentation, run the following command in the root directory of `OpenSquirrel`:
+In order to build OpenSquirrel documentation, run the following command in the root directory:
 
 ```shell
 mkdocs build
