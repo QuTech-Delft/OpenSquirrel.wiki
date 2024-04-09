@@ -10,7 +10,7 @@ The documentation is generated using [MkDocs](https://www.mkdocs.org).
         index.md          # The documentation homepage.
         tutorial.md
         how-to-guides.md      
-        reference.md      # Code references (auto-generated through `scripts/gen_reference_page.py`).
+        reference.md      # Code references (auto-generated through scripts/gen_reference_page.py).
 
 In order to build OpenSquirrel documentation, run the following command in the root directory:
 
