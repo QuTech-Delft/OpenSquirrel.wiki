@@ -1,27 +1,26 @@
-## Poetry
+## uv
 
 Project dependencies are specified in the `pyproject.toml` file in the root directory of the project.
 
-[Poetry website](https://python-poetry.org/)
+[uv website](https://docs.astral.sh/[uv](https://docs.astral.sh/uv/)/)
 
 Install dependencies:
 
 ```shell
-$ poetry install
+$ uv sync
 ```
 
-Start a Poetry shell:
+PyTest, MyPy and ruff can be run using `tox`,
 
-```shell
-$ poetry shell
+```
+tox
 ```
 
-Within the shell PyTest and MyPy can be run accordingly:
+They can also be ran indivually,
 
-```shell
-$ mypy -p opensquirrel
 ```
-
-```shell
-$ pytest
-```
+tox -e type
+tox -e lint
+tox -e test
+tox -e fix
+``` 
